@@ -62,6 +62,58 @@ body {
 }
 
 /* ==========================================
+   PRODUCT NOTICE (soft park / new SKU link)
+   ========================================== */
+.product-notice {
+    position: relative;
+    z-index: 900;
+    margin-top: 88px;
+    background: rgba(229, 57, 53, 0.1);
+    border-bottom: 1px solid rgba(229, 57, 53, 0.3);
+    padding: 0.85rem 0;
+    text-align: center;
+}
+
+.product-notice p {
+    margin: 0;
+    color: var(--gray-300);
+    font-size: 0.95rem;
+    line-height: 1.5;
+}
+
+.product-notice a {
+    color: var(--white);
+    font-weight: 700;
+    text-decoration: underline;
+    text-underline-offset: 3px;
+}
+
+.product-notice a:hover {
+    color: var(--blue-primary);
+}
+
+.product-notice-sep {
+    margin: 0 0.4rem;
+    color: var(--gray-400);
+}
+
+/* Notice already clears the fixed nav — tighten hero top padding */
+.product-notice + .hero {
+    padding-top: 1.5rem;
+}
+
+@media (max-width: 768px) {
+    .product-notice {
+        margin-top: 72px;
+        padding: 0.75rem 1rem;
+    }
+
+    .product-notice p {
+        font-size: 0.88rem;
+    }
+}
+
+/* ==========================================
    NAVIGATION
    ========================================== */
 .navbar {
