@@ -1,0 +1,490 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=1">
+    <meta name="description"
+        content="AI chat for your service business website. Catch after-hours leads, answer FAQs, and book messages while you sleep. Simple embed. From $29/mo.">
+    <meta name="keywords"
+        content="AI chatbot, website chat, after-hours leads, service business, auto shop chatbot, HVAC chat, salon AI chat">
+    <meta name="author" content="The Smart Layer">
+    <meta property="og:title" content="AI Website Chat | The Smart Layer">
+    <meta property="og:description"
+        content="Paste one script on your site. AI answers FAQs and catches leads after hours. From $29/mo.">
+    <meta property="og:type" content="website">
+    <meta property="og:url" content="https://thesmartlayer.com/chat.html">
+    <title>AI Website Chat | The Smart Layer</title>
+    <script async src="https://www.googletagmanager.com/gtag/js?id=G-4LNWJ5WM72"></script>
+    <script>
+        window.dataLayer = window.dataLayer || [];
+        function gtag() { dataLayer.push(arguments); }
+        gtag('js', new Date());
+        gtag('config', 'G-4LNWJ5WM72');
+    </script>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800;900&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="styles.css">
+    <style>
+        /* Offer page layout — reuses site tokens from styles.css */
+        .offer-banner {
+            margin-top: 88px;
+            background: rgba(229, 57, 53, 0.12);
+            border-bottom: 1px solid rgba(229, 57, 53, 0.35);
+            padding: 0.85rem 0;
+            text-align: center;
+            font-size: 0.95rem;
+            color: var(--gray-300);
+        }
+
+        .offer-banner a {
+            color: var(--white);
+            font-weight: 700;
+            text-decoration: underline;
+            text-underline-offset: 3px;
+        }
+
+        .offer-hero {
+            padding: 4rem 0 3.5rem;
+            position: relative;
+            overflow: hidden;
+        }
+
+        .offer-hero .hero-content {
+            max-width: 720px;
+            margin: 0 auto;
+            text-align: center;
+        }
+
+        .offer-eyebrow {
+            display: inline-block;
+            background: rgba(229, 57, 53, 0.12);
+            border: 1px solid rgba(229, 57, 53, 0.35);
+            color: var(--blue-primary);
+            font-size: 0.75rem;
+            font-weight: 700;
+            text-transform: uppercase;
+            letter-spacing: 0.08em;
+            padding: 0.4rem 1rem;
+            border-radius: 999px;
+            margin-bottom: 1.25rem;
+        }
+
+        .offer-hero .hero-title {
+            font-size: clamp(2rem, 4vw, 3rem);
+            margin-bottom: 1rem;
+        }
+
+        .offer-hero .hero-subtitle {
+            font-size: 1.15rem;
+            color: var(--gray-300);
+            max-width: 560px;
+            margin: 0 auto 2rem;
+        }
+
+        .offer-hero .hero-cta {
+            justify-content: center;
+            flex-wrap: wrap;
+        }
+
+        .offer-note {
+            margin-top: 1.5rem;
+            font-size: 0.9rem;
+            color: var(--gray-400);
+        }
+
+        .offer-section {
+            padding: 4.5rem 0;
+        }
+
+        .offer-section.alt {
+            background: var(--navy-light);
+            border-top: 1px solid rgba(255, 255, 255, 0.05);
+            border-bottom: 1px solid rgba(255, 255, 255, 0.05);
+        }
+
+        .steps-grid {
+            display: grid;
+            grid-template-columns: repeat(3, 1fr);
+            gap: 2rem;
+            margin-top: 3rem;
+        }
+
+        .step-card {
+            background: var(--navy-deep);
+            border: 1px solid rgba(255, 255, 255, 0.06);
+            border-radius: 16px;
+            padding: 2rem;
+        }
+
+        .step-number {
+            display: inline-flex;
+            align-items: center;
+            justify-content: center;
+            width: 36px;
+            height: 36px;
+            border-radius: 10px;
+            background: linear-gradient(135deg, var(--blue-primary), var(--orange-primary));
+            color: var(--white);
+            font-weight: 800;
+            margin-bottom: 1rem;
+        }
+
+        .step-card h3 {
+            font-size: 1.25rem;
+            margin-bottom: 0.75rem;
+        }
+
+        .step-card p {
+            color: var(--gray-300);
+            font-size: 0.98rem;
+            line-height: 1.65;
+        }
+
+        .offer-demo-hint {
+            text-align: center;
+            margin-top: 2rem;
+            color: var(--gray-300);
+            font-size: 1.05rem;
+        }
+
+        .offer-demo-hint strong {
+            color: var(--white);
+        }
+
+        .waitlist-card {
+            max-width: 560px;
+            margin: 3rem auto 0;
+            background: var(--navy-deep);
+            border: 1px solid rgba(255, 255, 255, 0.08);
+            border-radius: 20px;
+            padding: 2.25rem;
+        }
+
+        .waitlist-card .form-row {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 1rem;
+        }
+
+        .waitlist-success {
+            display: none;
+            text-align: center;
+            padding: 1.5rem;
+            color: var(--gray-300);
+        }
+
+        .waitlist-success.active {
+            display: block;
+        }
+
+        .waitlist-success h3 {
+            color: var(--white);
+            margin-bottom: 0.5rem;
+        }
+
+        .install-note {
+            text-align: center;
+            margin-top: 1.5rem;
+            color: var(--gray-400);
+            font-size: 0.95rem;
+        }
+
+        .install-note a {
+            color: var(--blue-primary);
+            font-weight: 600;
+        }
+
+        .nav-logo-link {
+            text-decoration: none;
+            color: inherit;
+        }
+
+        @media (max-width: 900px) {
+            .steps-grid {
+                grid-template-columns: 1fr;
+            }
+
+            .waitlist-card .form-row {
+                grid-template-columns: 1fr;
+            }
+
+            .offer-banner {
+                margin-top: 72px;
+                padding: 0.75rem 1rem;
+                font-size: 0.88rem;
+            }
+        }
+    </style>
+</head>
+
+<body>
+    <nav class="navbar">
+        <div class="container">
+            <div class="nav-content">
+                <a href="/" class="logo nav-logo-link">THE SMART <span class="logo-accent">LAYER</span></a>
+                <div class="nav-menu">
+                    <a href="#how-it-works" class="nav-link">How it works</a>
+                    <a href="#pricing" class="nav-link">Pricing</a>
+                    <a href="#waitlist" class="nav-link">Get started</a>
+                    <a href="/" class="btn btn-secondary nav-cta">Main site</a>
+                    <a href="#waitlist" class="btn btn-primary nav-cta">Join waitlist</a>
+                </div>
+                <button class="mobile-menu-toggle" aria-label="Toggle menu">
+                    <span></span><span></span><span></span>
+                </button>
+            </div>
+        </div>
+    </nav>
+
+    <div class="offer-banner">
+        Self-serve AI chat for your website — not the full custom platform.
+        <a href="#waitlist">Join the waitlist</a>
+    </div>
+
+    <section class="offer-hero">
+        <div class="container">
+            <div class="hero-content">
+                <span class="offer-eyebrow">New product</span>
+                <h1 class="hero-title">AI chat for your website that <span class="gradient-text">catches after-hours leads</span></h1>
+                <p class="hero-subtitle">
+                    One small script on your site. It answers common questions, takes a name and phone number,
+                    and emails you the lead — even when the shop is closed.
+                </p>
+                <div class="hero-cta">
+                    <a href="#waitlist" class="btn btn-primary btn-large">Join the waitlist</a>
+                    <a href="#pricing" class="btn btn-secondary btn-large">See pricing</a>
+                </div>
+                <p class="offer-note">Built for service businesses with a site that already gets traffic.
+                    Try the live demo — open the chat bubble in the corner.</p>
+            </div>
+        </div>
+        <div class="bg-decoration decoration-1"></div>
+        <div class="bg-decoration decoration-2"></div>
+    </section>
+
+    <section class="offer-section alt" id="how-it-works">
+        <div class="container">
+            <div class="section-header">
+                <h2 class="section-title">How it works</h2>
+                <p class="section-subtitle">No full website rebuild. No phone agent. Just chat that works after hours.</p>
+            </div>
+            <div class="steps-grid">
+                <div class="step-card">
+                    <div class="step-number">1</div>
+                    <h3>Sign up</h3>
+                    <p>Tell us your business name, hours, and a few FAQs. We set the chat to sound like you.</p>
+                </div>
+                <div class="step-card">
+                    <div class="step-number">2</div>
+                    <h3>Paste one script</h3>
+                    <p>Drop a single line into your site (or we can do it for you). The chat bubble shows up right away.</p>
+                </div>
+                <div class="step-card">
+                    <div class="step-number">3</div>
+                    <h3>Catch leads</h3>
+                    <p>Visitors get answers at 10pm. You get the lead by email — ready to call back in the morning.</p>
+                </div>
+            </div>
+            <p class="offer-demo-hint"><strong>Try it now:</strong> the chat bubble on this page is the real widget.</p>
+        </div>
+    </section>
+
+    <section class="pricing-section" id="pricing">
+        <div class="container">
+            <div class="section-header">
+                <h2 class="section-title dark">Simple monthly pricing</h2>
+                <p class="section-subtitle dark">Sketch pricing while we open the waitlist. Stripe checkout comes next.</p>
+            </div>
+            <div class="pricing-grid">
+                <div class="pricing-card">
+                    <div class="pricing-badge">STARTER</div>
+                    <div class="pricing-header">
+                        <h3 class="tier-name">Starter</h3>
+                        <div class="tier-price">
+                            <span class="price-currency">$</span>
+                            <span class="price-amount">29</span>
+                            <span class="price-period">/month</span>
+                        </div>
+                    </div>
+                    <ul class="pricing-features">
+                        <li>AI chat on your website</li>
+                        <li>About 300 AI chats / month</li>
+                        <li>Lead capture (name + contact)</li>
+                        <li>Email alerts for new leads</li>
+                    </ul>
+                    <a href="#waitlist" class="btn btn-secondary btn-large pricing-cta">Join waitlist</a>
+                </div>
+
+                <div class="pricing-card featured">
+                    <div class="popular-badge">Most useful</div>
+                    <div class="pricing-badge highlight">GROWTH</div>
+                    <div class="pricing-header">
+                        <h3 class="tier-name">Growth</h3>
+                        <div class="tier-price">
+                            <span class="price-currency">$</span>
+                            <span class="price-amount">59</span>
+                            <span class="price-period">/month</span>
+                        </div>
+                    </div>
+                    <ul class="pricing-features">
+                        <li>Everything in Starter</li>
+                        <li>About 1,000 AI chats / month</li>
+                        <li>Lead email + SMS alert</li>
+                        <li>Custom greeting & FAQ training</li>
+                    </ul>
+                    <a href="#waitlist" class="btn btn-primary btn-large pricing-cta">Join waitlist</a>
+                </div>
+
+                <div class="pricing-card">
+                    <div class="pricing-badge">PRO</div>
+                    <div class="pricing-header">
+                        <h3 class="tier-name">Pro</h3>
+                        <div class="tier-price">
+                            <span class="price-currency">$</span>
+                            <span class="price-amount">99</span>
+                            <span class="price-period">/month</span>
+                        </div>
+                    </div>
+                    <ul class="pricing-features">
+                        <li>Everything in Growth</li>
+                        <li>Booking link / simple calendar</li>
+                        <li>Higher chat allowance</li>
+                        <li>Priority setup help</li>
+                    </ul>
+                    <a href="#waitlist" class="btn btn-secondary btn-large pricing-cta">Join waitlist</a>
+                </div>
+            </div>
+            <div class="pricing-footer">
+                <p class="pricing-disclaimer">
+                    Optional install help: <strong style="color: var(--white);">$149 one-time</strong> — we paste the script and train your FAQs.
+                    Annual plans get 2 months free once billing is live.
+                </p>
+            </div>
+        </div>
+    </section>
+
+    <section class="offer-section alt" id="waitlist">
+        <div class="container">
+            <div class="section-header">
+                <h2 class="section-title">Get on the waitlist</h2>
+                <p class="section-subtitle">Self-serve signup and Stripe are next. Leave your details and we’ll reach out when your spot is ready.</p>
+            </div>
+
+            <div class="waitlist-card">
+                <form class="contact-form" name="chat-waitlist" method="POST" data-netlify="true" netlify-honeypot="bot-field" id="waitlist-form">
+                    <input type="hidden" name="form-name" value="chat-waitlist">
+                    <p style="display:none;">
+                        <label>Don’t fill this out: <input name="bot-field"></label>
+                    </p>
+                    <div class="form-row">
+                        <div class="form-group">
+                            <label for="wl-name">Your name *</label>
+                            <input type="text" id="wl-name" name="name" required placeholder="Jane Smith">
+                        </div>
+                        <div class="form-group">
+                            <label for="wl-business">Business name *</label>
+                            <input type="text" id="wl-business" name="business" required placeholder="Main Street Auto">
+                        </div>
+                    </div>
+                    <div class="form-row">
+                        <div class="form-group">
+                            <label for="wl-email">Email *</label>
+                            <input type="email" id="wl-email" name="email" required placeholder="you@business.com">
+                        </div>
+                        <div class="form-group">
+                            <label for="wl-website">Website</label>
+                            <input type="url" id="wl-website" name="website" placeholder="https://yoursite.com">
+                        </div>
+                    </div>
+                    <div class="form-group">
+                        <label for="wl-plan">Interested plan</label>
+                        <select id="wl-plan" name="plan">
+                            <option value="starter">Starter — $29/mo</option>
+                            <option value="growth" selected>Growth — $59/mo</option>
+                            <option value="pro">Pro — $99/mo</option>
+                            <option value="install">Want install help ($149)</option>
+                            <option value="unsure">Not sure yet</option>
+                        </select>
+                    </div>
+                    <div class="form-group">
+                        <label for="wl-message">Anything we should know? (optional)</label>
+                        <textarea id="wl-message" name="message" rows="3" placeholder="Hours, common questions, or when you want to go live"></textarea>
+                    </div>
+                    <button type="submit" class="btn btn-primary btn-large form-submit" style="width:100%;justify-content:center;">Join waitlist</button>
+                </form>
+                <div class="waitlist-success" id="waitlist-success">
+                    <h3>You’re on the list</h3>
+                    <p>Thanks — we’ll email you when self-serve signup is ready. Prefer to talk sooner? Email us below.</p>
+                </div>
+                <p class="install-note">
+                    Prefer email?
+                    <a id="waitlist-mailto" href="#">Get started by email</a>
+                </p>
+            </div>
+        </div>
+    </section>
+
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-logo">THE SMART <span class="logo-accent">LAYER</span></div>
+                <div class="footer-links">
+                    <a href="/">Home</a>
+                    <span class="footer-divider">|</span>
+                    <a href="/privacy.html">Privacy Policy</a>
+                    <span class="footer-divider">|</span>
+                    <a href="/terms.html">Terms of Service</a>
+                </div>
+                <div class="footer-copyright">© 2026 The Smart Layer. All rights reserved.</div>
+            </div>
+        </div>
+    </footer>
+
+    <script>
+        (function () {
+            var u = 'info';
+            var d = 'thesmartlayer';
+            var t = 'com';
+            var e = u + '@' + d + '.' + t;
+            var subject = encodeURIComponent('AI website chat — get started');
+            var body = encodeURIComponent('Hi John,\n\nI want AI chat on my website.\n\nBusiness:\nWebsite:\nPlan interest (Starter $29 / Growth $59 / Pro $99):\n\nThanks');
+            var mail = document.getElementById('waitlist-mailto');
+            if (mail) {
+                mail.href = 'mai' + 'lto:' + e + '?subject=' + subject + '&body=' + body;
+            }
+
+            var form = document.getElementById('waitlist-form');
+            var success = document.getElementById('waitlist-success');
+            if (form) {
+                form.addEventListener('submit', function (event) {
+                    event.preventDefault();
+                    var data = new FormData(form);
+                    fetch('/', {
+                        method: 'POST',
+                        headers: { 'Content-Type': 'application/x-www-form-urlencoded' },
+                        body: new URLSearchParams(data).toString()
+                    }).then(function () {
+                        form.style.display = 'none';
+                        if (success) success.classList.add('active');
+                    }).catch(function () {
+                        window.location.href = mail ? mail.href : ('mai' + 'lto:' + e);
+                    });
+                });
+            }
+
+            var toggle = document.querySelector('.mobile-menu-toggle');
+            var menu = document.querySelector('.nav-menu');
+            if (toggle && menu) {
+                toggle.addEventListener('click', function () {
+                    menu.classList.toggle('active');
+                    toggle.classList.toggle('active');
+                });
+            }
+        })();
+    </script>
+    <script src="smartlayer-chatbot.js"></script>
+</body>
+
+</html>
